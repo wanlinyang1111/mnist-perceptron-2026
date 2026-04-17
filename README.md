@@ -68,7 +68,7 @@ mnist-perceptron-2026/
 2. Open project in IntelliJ IDEA
 3. Add JUnit 4.13.2 and Hamcrest 1.3 as dependencies
 4. Run `Main.java` to train and evaluate
-5. Run `NeuralNetworkTest.java` to run unit tests (17/17 should pass)
+5. Run `NeuralNetworkTest.java` to run unit tests (19/19 should pass)
 
 ## Unit Tests
 
