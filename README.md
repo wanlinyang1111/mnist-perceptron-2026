@@ -59,7 +59,7 @@ mnist-perceptron-2026/
     │       ├── Layer.java                   # single layer with weights/biases
     │       └── ActivationFunction.java      # ReLU and Softmax
     └── test/java/network/
-        └── NeuralNetworkTest.java           # 17 unit tests
+        └── NeuralNetworkTest.java           # 19 unit tests
 ```
 
 ## How to Run
@@ -72,12 +72,15 @@ mnist-perceptron-2026/
 
 ## Unit Tests
 
-17 unit tests covering:
+19 unit tests covering:
 - ReLU and Softmax correctness
 - Layer output size and value range
 - Network forward pass, prediction range, and training convergence
+- Weight updates after backpropagation
+- Edge cases: all-zero and all-one inputs
 
-All 17 tests pass ✅
+
+All 19 tests pass ✅
 <img width="1496" height="967" alt="Screenshot 2026-04-08 at 14 14 53" src="https://github.com/user-attachments/assets/3f17dc5a-418e-440e-8c14-25c103aa0d94" />
 
 ## Data
